@@ -1,0 +1,1 @@
+This Virus Has no Malicious code, and not really a _REAL_ Virus. But it acts like one. and is Pretty cool to watch. Also If you want to make sure your work is not going to be deleted, Run it on a VM.
